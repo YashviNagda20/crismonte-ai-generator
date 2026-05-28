@@ -39,6 +39,11 @@ Requires access to the **Anthropic Claude API** (handled natively in the Claude.
 
 ---
 
+## Research & Results
+This tool was evaluated in a blind comparison study against human-written listings across 10 properties. AI scored **4.72/5** vs human **4.36/5**. [Read the full report](./Final_Report_Team17.pdf)
+
+---
+
 ## Context
 
 This tool was developed iteratively with client feedback across two versions (V1 → V2), expanding from 3 fixed languages to 5 flexible languages, tightening word count, adding per-language title translation, and improving copy + UX based on real usage.
