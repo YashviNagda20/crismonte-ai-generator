@@ -40,7 +40,7 @@ Requires access to the **Anthropic Claude API** (handled natively in the Claude.
 ---
 
 ## Research & Results
-This tool was evaluated in a blind comparison study against human-written listings across 10 properties. AI scored **4.72/5** vs human **4.36/5**. [Read the full report](./Final_Report_Team17.pdf)
+This tool was evaluated in a blind comparison study against human-written listings across 10 properties. AI scored **4.72/5** vs human **4.36/5**. [Read the full report](AI_Report.pdf)
 
 ---
 
