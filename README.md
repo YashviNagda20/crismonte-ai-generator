@@ -47,3 +47,12 @@ This tool was evaluated in a blind comparison study against human-written listin
 ## Context
 
 This tool was developed iteratively with client feedback across two versions (V1 → V2), expanding from 3 fixed languages to 5 flexible languages, tightening word count, adding per-language title translation, and improving copy + UX based on real usage.
+
+---
+
+## Team
+Built as a group project for the *AGI and the Business World* course at Hult International Business School (March 2026).
+
+- **Yashvi Nagda** — AI tool development, prompt engineering, UI/UX
+- **João Ponte** — research methodology, analysis, report writing  
+- **Maria Victoria Virasoro** — research methodology, analysis, report writing
